@@ -2,7 +2,7 @@
 
 Türkçe doğal dildeki soruyu SQL'e çeviren, sorguyu salt okunur modda çalıştıran, hata alırsa hata mesajını okuyup **kendini düzelten** ve sonucu tablo, otomatik grafik ve kısa Türkçe açıklama olarak sunan bir LLM ajanı.
 
-**Canlı demo:** _(Streamlit Cloud linki buraya)_
+**Canlı demo:** [_(Streamlit Cloud linki buraya)_](https://tr-text2sql-agent.streamlit.app/)
 
 ## Özellikler
 - **LLM:** Google Gemini (2.5 Flash / Flash-Lite / Pro), sıcaklık 0
